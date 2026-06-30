@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>VANGUARD FIRE | Elite Fire Protection Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-dim": "#cbdbf5",
+                    "primary": "#b80035",
+                    "tertiary-fixed": "#ffddb8",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#e5bdbe",
+                    "on-primary-container": "#fffaf9",
+                    "on-background": "#0b1c30",
+                    "outline": "#906f70",
+                    "secondary": "#545f73",
+                    "inverse-primary": "#ffb3b6",
+                    "primary-fixed": "#ffdada",
+                    "on-primary-fixed": "#40000c",
+                    "on-tertiary-fixed-variant": "#653e00",
+                    "on-primary-fixed-variant": "#920028",
+                    "on-tertiary-container": "#fffaf9",
+                    "secondary-fixed": "#d8e3fb",
+                    "on-tertiary-fixed": "#2a1700",
+                    "inverse-on-surface": "#eaf1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed": "#111c2d",
+                    "error-container": "#ffdad6",
+                    "secondary-container": "#d5e0f8",
+                    "surface-container-low": "#eff4ff",
+                    "surface-variant": "#d3e4fe",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "on-secondary-container": "#586377",
+                    "on-surface-variant": "#5c3f40",
+                    "primary-fixed-dim": "#ffb3b6",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#be0037",
+                    "tertiary-container": "#a36700",
+                    "surface-container-high": "#dce9ff",
+                    "on-tertiary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "tertiary-fixed-dim": "#ffb95f",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#bcc7de",
+                    "surface-container-highest": "#d3e4fe",
+                    "inverse-surface": "#213145",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#f8f9ff",
+                    "primary-container": "#e11d48",
+                    "surface-container": "#e5eeff",
+                    "tertiary": "#815100",
+                    "surface": "#f8f9ff",
+                    "background": "#f8f9ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "16px",
+                    "md": "24px",
+                    "xl": "64px",
+                    "xs": "8px",
+                    "margin-desktop": "48px",
+                    "base": "4px",
+                    "gutter": "24px",
+                    "lg": "40px",
+                    "margin-mobile": "16px"
+            },
+            "fontFamily": {
+                    "display": ["Oswald"],
+                    "body-sm": ["Inter"],
+                    "body-md": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "headline-lg": ["Oswald"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Oswald"],
+                    "label-md": ["Inter"],
+                    "headline-lg-mobile": ["Oswald"]
+            },
+            "fontSize": {
+                    "display": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-bold": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .industrial-grid {
+            background-image: radial-gradient(rgba(144, 111, 112, 0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .btn-active-state:active {
+            transform: scale(0.95);
+            opacity: 0.9;
+        }
+        .warning-stripes {
+            background: repeating-linear-gradient(
+                45deg,
+                #b80035,
+                #b80035 10px,
+                #920028 10px,
+                #920028 20px
+            );
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background industrial-grid font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-[1440px] mx-auto h-20">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed text-3xl">shield</span>
+<span class="text-headline-md font-display font-bold uppercase tracking-tighter text-primary dark:text-primary-fixed">VANGUARD FIRE</span>
+</div>
+<nav class="hidden md:flex items-center gap-lg">
+<a class="font-label-bold text-label-bold text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1" href="#">HOME</a>
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">SUPPRESSION</a>
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">DETECTION</a>
+<a class="font-label-bold text-label-bold text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors" href="#">SERVICES</a>
+</nav>
+<button class="bg-primary text-white px-md py-sm font-display font-bold tracking-wider hover:bg-primary-container transition-all btn-active-state">
+                EMERGENCY RESPONSE
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[751px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-on-background/90 to-on-background/40 z-10"></div>
+<img class="w-full h-full object-cover" data-alt="A professional, high-angle cinematic shot of a modern industrial facility equipped with advanced fire suppression piping and high-visibility red fire equipment. The lighting is dramatic and technical, with sharp highlights reflecting off polished steel surfaces. The overall aesthetic is industrial modernism with a palette of deep slates and safety red accents, evoking total reliability and architectural precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLyx4Z_AhGoRjaKqiWOJlc61Kd4C1xQI4cGYfbcpIGG38Gz8PzW7pP7WyJRfxOKgAMZd5xfhtomKK6VuOSkcxm9vvmCOEd3u9czXwRNeh3QxyaU_mFe8tQhVV-yupBlOF0pAPC-0mmt7Bzn0lcDDsQEibl6_dL9pE89Mh_aAPOKFEjGPnhXtUUtoMuI2hHfpyijH6KgnA5OW5V77w4OD8AmUKuE9aCnjFNkMN6eZqU-EDZ73U8ET3z4D5HEOzGOaRWFUvWhvmdRigl"/>
+</div>
+<div class="relative z-20 max-w-[1440px] mx-auto px-margin-desktop w-full">
+<div class="max-w-2xl space-y-md">
+<div class="inline-block py-1 px-3 border-l-4 border-primary bg-primary/10">
+<span class="font-label-bold text-label-bold text-white uppercase tracking-widest">Premium Protection</span>
+</div>
+<h1 class="font-display text-white text-[56px] leading-[1.1] font-bold uppercase tracking-tight">ELITE FIRE PROTECTION SOLUTIONS</h1>
+<p class="font-body-lg text-surface-variant max-w-xl">Industrial-grade equipment and specialized safety services for maximum facility protection, engineered to withstand the most demanding environments.</p>
+<div class="flex flex-wrap gap-md pt-sm">
+<button class="bg-primary text-white px-xl py-md font-display font-bold text-lg uppercase tracking-widest hover:brightness-110 transition-all btn-active-state">
+                            View Catalog
+                        </button>
+<button class="border-2 border-white text-white px-xl py-md font-display font-bold text-lg uppercase tracking-widest hover:bg-white/10 transition-all btn-active-state">
+                            Get a Quote
+                        </button>
+</div>
+</div>
+</div>
+<!-- Technical Detail Ornament -->
+<div class="absolute bottom-0 right-0 p-margin-desktop hidden lg:block opacity-20">
+<div class="w-48 h-48 border border-white flex items-center justify-center">
+<div class="w-40 h-40 border border-white flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-6xl">engineering</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="bg-on-background py-xl border-t-4 border-primary">
+<div class="max-w-[1440px] mx-auto px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-lg text-center">
+<div class="space-y-xs">
+<h3 class="font-display text-[40px] text-primary leading-none">25+</h3>
+<p class="font-label-bold text-label-bold text-surface-dim uppercase tracking-widest">Years Experience</p>
+</div>
+<div class="space-y-xs">
+<h3 class="font-display text-[40px] text-primary leading-none">5000+</h3>
+<p class="font-label-bold text-label-bold text-surface-dim uppercase tracking-widest">Projects Done</p>
+</div>
+<div class="space-y-xs">
+<h3 class="font-display text-[40px] text-primary leading-none">50+</h3>
+<p class="font-label-bold text-label-bold text-surface-dim uppercase tracking-widest">Certifications</p>
+</div>
+<div class="space-y-xs">
+<h3 class="font-display text-[40px] text-primary leading-none">24/7</h3>
+<p class="font-label-bold text-label-bold text-surface-dim uppercase tracking-widest">Emergency Support</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-xl bg-surface">
+<div class="max-w-[1440px] mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-xl border-b border-outline-variant pb-md">
+<div>
+<p class="font-label-bold text-label-bold text-primary uppercase mb-2">Technical Inventory</p>
+<h2 class="font-display text-headline-lg uppercase text-on-background">Featured Equipment</h2>
+</div>
+<a class="font-label-bold text-label-bold text-on-background hover:text-primary transition-colors flex items-center gap-2 mb-1" href="#">
+                        VIEW ALL PRODUCTS <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<!-- Product Card 1 -->
+<div class="bg-white border border-outline-variant hover:border-primary transition-all group overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 aspect-square relative bg-surface-container-low p-md">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="A professional studio product photograph of a large-scale industrial dry chemical fire extinguisher, finished in high-gloss safety red with reflective instructional labels. The product is set against a clean, minimalist light gray background with sharp precision shadows. The lighting highlights the durable metal construction and technical safety valves. The style is clean, corporate industrial, and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1KvwOR7r3YNNyUORnAZ9veYQff15R3DRSByZeTs-rxIgDCMfGB9HhnJJol_1hy8reFaL2t3a5uIkzThhVlAzdVRb2jJOx1Pm7VV8N2u4y2Jc5w3GqILchrFzsBctxuUBrzcAvXqYKpa9OhFDBfy4flDdP6UJB31FbHP0wn5xjmkTTU-RB6G-rcUXpj6nZU5jEhlHUJzyjWrBxfkS-ZUBivzFOnrarJFUfP4-FqrzzdEykL_-4C5FICxGpqDsDIUbzO4e_ne9ePbY9"/>
+</div>
+<div class="md:w-1/2 p-lg flex flex-col justify-center">
+<p class="font-label-bold text-label-bold text-tertiary uppercase mb-2">Class ABC/BC</p>
+<h3 class="font-display text-headline-md text-on-background mb-4 uppercase">Industrial Extinguishers</h3>
+<p class="font-body-sm text-secondary mb-lg">Heavy-duty suppression units designed for petrochemical and industrial environments with high-capacity discharge rates.</p>
+<button class="mt-auto border-2 border-on-background px-md py-sm font-label-bold text-label-bold hover:bg-on-background hover:text-white transition-all uppercase tracking-widest">Technical Specs</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="bg-white border border-outline-variant hover:border-primary transition-all group overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 aspect-square relative bg-surface-container-low p-md">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="Close-up architectural shot of a precision-engineered bronze hydrant valve system mounted on a industrial slate-colored wall. The valve features heavy-duty wheel handles and high-pressure brass fittings. The scene is shot with crisp, clear focus showing the technical detail of the threads and manufacturing. The aesthetic is clean and professional, focusing on the quality of hardware." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQ2yqg2cikCfK6qPJ3D0Dhvk4tCuUoaxVjgukSjuuoZyKZIM7S-RCr4rx8YA9vVazTzlW_ape1l8BWWmAN4nzZ8JMRmfJ0hdAL1MP10YrUyNzbnLRi-gMWpBeFwLFuENTJtr_e5pKEvoTuU4VicJ-S8FmCkbQxMzGiESYtZQWPlRKh8Dx3DQDw4GkgExD6c6plYN0HYqY-62GVulXeR-38ECh4NZTWDQ0iurQnwH1LMRTV69KiwCKh_NtrOzCEvdppd5zFrFj9u9OX"/>
+</div>
+<div class="md:w-1/2 p-lg flex flex-col justify-center">
+<p class="font-label-bold text-label-bold text-tertiary uppercase mb-2">High Pressure</p>
+<h3 class="font-display text-headline-md text-on-background mb-4 uppercase">Hydrant Valves</h3>
+<p class="font-body-sm text-secondary mb-lg">Corrosion-resistant bronze and brass fittings compliant with international fire safety standards for municipal and site use.</p>
+<button class="mt-auto border-2 border-on-background px-md py-sm font-label-bold text-label-bold hover:bg-on-background hover:text-white transition-all uppercase tracking-widest">Technical Specs</button>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="bg-white border border-outline-variant hover:border-primary transition-all group overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 aspect-square relative bg-surface-container-low p-md">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated fire detection sensor unit mounted on a modern ceiling, featuring minimalist industrial design with a small status LED. The sensor is surrounded by a sleek, technical architecture. Lighting is soft and professional, highlighting the clean lines of the device. The color palette is composed of shades of white and light slate, communicating advanced technology and precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj6FCpBJO7qc6p7pkGnSYHZ-ZW6XW2Yfykqi0fzLHEcCmxN7srvz_T279BabqVw9V5l4nWzUGufIy3IhHTWkRnQEYzf80ZqpKGiwHFZY88oRPsJrEOoRy44EgzMjtcAJRrKA1VEdslrCnvoBqkro0al3KzueDivBYRw9ykhzMvTXcOMVKbdk30WjWlz_B8WfO_Vc4n3gts4hzjbawTXZpVycwLGY2Fj10kY5NKTH4XWNaZZsSosTPfOY2W4nZb_Khemfh16VgYBY0R"/>
+</div>
+<div class="md:w-1/2 p-lg flex flex-col justify-center">
+<p class="font-label-bold text-label-bold text-tertiary uppercase mb-2">Detection Systems</p>
+<h3 class="font-display text-headline-md text-on-background mb-4 uppercase">Advanced Sensors</h3>
+<p class="font-body-sm text-secondary mb-lg">Intelligent smoke and heat detection modules with integrated connectivity for smart building management systems.</p>
+<button class="mt-auto border-2 border-on-background px-md py-sm font-label-bold text-label-bold hover:bg-on-background hover:text-white transition-all uppercase tracking-widest">Technical Specs</button>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="bg-white border border-outline-variant hover:border-primary transition-all group overflow-hidden flex flex-col md:flex-row">
+<div class="md:w-1/2 aspect-square relative bg-surface-container-low p-md">
+<img class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" data-alt="A wall-mounted industrial fire hose reel cabinet with a glass front, showing a neatly coiled heavy-duty red fire hose and nozzle. The cabinet is integrated into a clean, modern concrete wall. The design is functional and high-end, using premium materials. The lighting is focused and clear, highlighting the readiness and accessibility of the safety equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1RVgNOz1ctEG9MAufws7Mds1Nm8LPy8BfeCQ7ug0rhHB6RkIpnBwLenkR72ZL4Ghx0gE20pJj_3Q91Y6mKieQHi-8lQU8LNdoWzsHHTqoxwP66fc7YJ8R7uSTtTKuymyJA-eSh4PjYCrkTtPHLjcxPvteKeSHIKAzOOsJb1MpH25rLz8_ZorJgY7FEVw385SMlzsVUeK9y2GbPmdsEqUACl7uC00Zj1NrbDX7gj0cii926sr5BuztaBNlLezt1iuAFm8FsRpxhxD-"/>
+</div>
+<div class="md:w-1/2 p-lg flex flex-col justify-center">
+<p class="font-label-bold text-label-bold text-tertiary uppercase mb-2">Suppression Access</p>
+<h3 class="font-display text-headline-md text-on-background mb-4 uppercase">Heavy-Duty Reels</h3>
+<p class="font-body-sm text-secondary mb-lg">Durable, high-flow hose reels housed in impact-resistant industrial cabinets for immediate emergency response access.</p>
+<button class="mt-auto border-2 border-on-background px-md py-sm font-label-bold text-label-bold hover:bg-on-background hover:text-white transition-all uppercase tracking-widest">Technical Specs</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Section -->
+<section class="py-xl bg-surface-container-low relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full warning-stripes opacity-5 -skew-x-12 translate-x-20"></div>
+<div class="max-w-[1440px] mx-auto px-margin-desktop relative z-10">
+<div class="text-center max-w-3xl mx-auto mb-xl">
+<h2 class="font-display text-headline-lg text-on-background uppercase mb-md">Engineered Excellence</h2>
+<p class="font-body-md text-on-secondary-fixed-variant">We provide more than just equipment; we deliver peace of mind through a comprehensive safety ecosystem built on precision and technical expertise.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Why Card 1 -->
+<div class="bg-white p-lg shadow-sm border-t-4 border-primary space-y-md">
+<div class="w-12 h-12 bg-on-background flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">public</span>
+</div>
+<h3 class="font-display text-headline-md text-on-background uppercase">Global Standards</h3>
+<p class="font-body-sm text-secondary">All products are tested and certified to meet NFPA, EN, and local safety regulations, ensuring international-grade protection for your facility.</p>
+</div>
+<!-- Why Card 2 -->
+<div class="bg-white p-lg shadow-sm border-t-4 border-primary space-y-md">
+<div class="w-12 h-12 bg-on-background flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">construction</span>
+</div>
+<h3 class="font-display text-headline-md text-on-background uppercase">Expert Installation</h3>
+<p class="font-body-sm text-secondary">Our certified engineering teams handle every aspect of system deployment, from site survey to pressure testing and commissioning.</p>
+</div>
+<!-- Why Card 3 -->
+<div class="bg-white p-lg shadow-sm border-t-4 border-primary space-y-md">
+<div class="w-12 h-12 bg-on-background flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">history</span>
+</div>
+<h3 class="font-display text-headline-md text-on-background uppercase">Regular Maintenance</h3>
+<p class="font-body-sm text-secondary">Proactive service contracts and 24/7 technical support keep your suppression systems ready for operation at any moment.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="warning-stripes py-xl text-white text-center">
+<div class="max-w-4xl mx-auto px-margin-desktop space-y-md">
+<h2 class="font-display text-headline-lg uppercase font-bold tracking-tighter">Ready to secure your facility?</h2>
+<p class="font-body-lg text-white/90">Contact our specialist engineering team for a comprehensive fire safety audit and customized equipment quotation.</p>
+<div class="pt-md">
+<button class="bg-on-background text-white px-xl py-md font-display font-bold text-lg uppercase tracking-widest hover:bg-white hover:text-on-background transition-all btn-active-state shadow-lg">
+                        Request Quote
+                    </button>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl bg-white industrial-grid">
+<div class="max-w-[1440px] mx-auto px-margin-desktop">
+<div class="max-w-4xl mx-auto bg-surface p-xl relative border-l-8 border-primary shadow-lg">
+<span class="material-symbols-outlined absolute -top-8 -left-4 text-primary text-6xl opacity-20">format_quote</span>
+<div class="space-y-lg">
+<p class="font-display text-headline-md italic text-on-background leading-relaxed">
+                            "Vanguard Fire revolutionized our warehouse safety protocols. Their technical expertise during the installation of our automated suppression system was unmatched. We now operate with the highest level of confidence."
+                        </p>
+<div class="flex items-center gap-md">
+<div class="w-16 h-16 rounded-full overflow-hidden bg-primary-fixed">
+<img class="w-full h-full object-cover" data-alt="Professional headshot of a corporate industrial safety manager in a light-filled office. The individual is wearing a professional safety vest over a button-down shirt. The style is executive and authoritative, with a clean background. High-quality lighting highlights a trustworthy and experienced professional character." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIMuMfMYwN5b4QxVZyoMKJATSYxhetIDGEFBRsoVS9PjpccqtWOP-fjQwsklfEykJsLpU_GVtM5Ig65GKcbwB9SRl5YWGZMRtoMwvs5ByvWIKRQp9wVMJoV286zoFCF6BYXcKGyGn3RB1Obwi-8fozBZ3egszlDA60KUIIfsHgQub1f0YQPOOqxL1ScfbGrcawMhyHatRYdE_VtNGwT5MSkv8N71dUJoL8gL_X4EX7WcTBSukmomNkZHV34mKCdvLFoZUgEJWrm30n"/>
+</div>
+<div>
+<p class="font-display font-bold text-on-background uppercase tracking-wider">Marcus Thorne</p>
+<p class="font-label-bold text-label-bold text-secondary uppercase">Safety Director, Global Logistics Corp</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-on-background dark:bg-surface-container-lowest text-surface-dim pt-xl pb-md border-t-4 border-primary">
+<div class="max-w-[1440px] mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-lg">
+<div class="space-y-md">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary-fixed text-2xl">shield</span>
+<span class="font-display text-headline-md text-primary-fixed uppercase font-bold tracking-tighter">VANGUARD FIRE</span>
+</div>
+<p class="font-body-sm max-w-xs">Precision engineered protection for industrial, commercial, and high-risk environments. Reliability when it matters most.</p>
+<div class="flex gap-md">
+<a class="text-surface-dim hover:text-primary-fixed transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-surface-dim hover:text-primary-fixed transition-colors" href="#"><span class="material-symbols-outlined">contact_page</span></a>
+<a class="text-surface-dim hover:text-primary-fixed transition-colors" href="#"><span class="material-symbols-outlined">language</span></a>
+</div>
+</div>
+<div class="space-y-md">
+<h4 class="font-display text-headline-md text-primary-fixed uppercase text-base">Quick Links</h4>
+<ul class="space-y-sm font-body-sm">
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Product Catalog</a></li>
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Service Maintenance</a></li>
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Compliance Testing</a></li>
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Case Studies</a></li>
+</ul>
+</div>
+<div class="space-y-md">
+<h4 class="font-display text-headline-md text-primary-fixed uppercase text-base">Operations</h4>
+<ul class="space-y-sm font-body-sm">
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Safety Training</a></li>
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Careers</a></li>
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary-fixed hover:underline underline-offset-4 transition-all" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-md">
+<h4 class="font-display text-headline-md text-primary-fixed uppercase text-base">Contact Detail</h4>
+<div class="space-y-sm font-body-sm">
+<div class="flex items-start gap-xs">
+<span class="material-symbols-outlined text-primary text-sm mt-1">location_on</span>
+<span>4421 Industrial Blvd, Suite 200<br/>Houston, TX 77002, USA</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-sm">call</span>
+<span>+1 (800) 555-FIRE</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-sm">mail</span>
+<span>support@vanguardfire.com</span>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-[1440px] mx-auto px-margin-desktop mt-xl pt-md border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-body-sm text-[10px] uppercase tracking-widest text-surface-dim/60">© 2024 VANGUARD FIRE &amp; SAFETY. ALL RIGHTS RESERVED. PRECISION ENGINEERED PROTECTION.</p>
+<div class="flex items-center gap-md grayscale opacity-50">
+<span class="font-label-bold text-label-bold">ISO 9001 CERTIFIED</span>
+<span class="font-label-bold text-label-bold">NFPA MEMBER</span>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for hover states on industrial elements
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-2px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>
